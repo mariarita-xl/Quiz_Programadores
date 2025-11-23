@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Um quiz interativo para testar seus conhecimentos">
+    <title>Quiz para programadores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Quiz interativo para programadores</h1>
+        <p>Teste seus conhecimentos em programação e veja qual pontuação você consegue fazer!</p>
+    </header>
+    <main>
+
+        <!--Introdução-->
+        <section>
+            <h2>Sobre esse quiz</h2>
+            <p><strong>Esse quiz </strong>foi desenvolvido para testar seus conhecimentos
+                em programação, como linguagens de programação,
+                conceitos básicos e muito mais</p>
+            <p>Você encontrará diferentes tipos de perguntas, incluindo múltipla escolha,
+                texto e perguntas de data.<br>
+                <!--A tag br serve para pular para a outra linha--> Desafie-se com esse quiz!
+            </p>
+            <p>Voçê poderá encontrar alguns acrônimos como <abbr title="HyperText Markup Language">HTML</abbr> e <abbr
+                    title="Cascading Style Sheets">CSS </abbr>,
+                que são comumente usados em questões relacionadas ao desenvolvimento web.</p>
+            <!--A tag abbr serve para abreviação, pois quando por exemplo 
+                eu passar o mouse na palavra HTML ou CSS vai mostrar o significado do que é. -->
+        </section>
+
+        <!--Pergunta 1: múltipla escolha-->
+        <section>
+            <h2>Pergunta 1: Qual linguagem é usada para estruturar páginas web?</h2>
+            <form>
+                <input type="radio" value="Python" id="p1a" name="pergunta1">
+                <label for="p1a">Python</label> <br>
+
+                <input type="radio" value="HTML" id="p1b" name="pergunta1">
+                <label for="p1b">HTML</label> <br>
+
+                <input type="radio" value="Javascript" id="p1c" name="pergunta1">
+                <label for="p1c">Javascript</label> <br>
+
+                <input type="radio" value="Ruby" id="p1d" name="pergunta1">
+                <label for="p1d">Ruby</label> <br>
+            </form>
+        </section>
+
+        <!--Pergunta 2: texto-->
+        <section>
+            <h2>Pergunta 2: Na URL https://www.google.com o trecho "gogle.com" é o ____</h2>
+            <form>
+                <input type="text" id="p2" name="pergunta2" placeholder="Digite sua resposta...">
+            </form>
+        </section>
+
+        <!--Pergunta 3: senha-->
+        <section>
+            <h2>Pergunta 3: Escreva um exemplo de senha forte</h2>
+            <form>
+                <input type="password" id="p3" name="pergunta3" placeholder="Digite uma senha....">
+            </form>
+        </section>
+
+        <!--Pergunta 4: data-->
+        <section>
+            <h2>Pergunta 4: Em que ano o HTML lançou sua primeira versão</h2>
+            <form>
+                <input type="date" id="p4" name="pergunta4">
+            </form>
+        </section>
+
+        <!--Pergunta 5: seleção múltipla -->
+        <section>
+            <h2>Pergunta 5: Quais dessas tecnologias são consideradas linguagens de programação? </h2>
+            <form>
+                <input type="checkbox" id="p5a" name="pergunta5" value="Javascript">
+                <label for="p5a">Javascript</label> <br>
+
+                <input type="checkbox" id="p5b" name="pergunta5" value="HTML">
+                <label for="p5b">HTML</label> <br>
+
+                <input type="checkbox" id="p5c" name="pergunta5" value="Java">
+                <label for="p5c">Java</label> <br>
+
+                <input type="checkbox" id="p5d" name="pergunta5" value="CSS">
+                <label for="p5d">CSS</label> <br>
+            </form>
+        </section>
+
+        <!--Pergunta 6: upload de arquivo-->
+        <section>
+            <h2>Pergunta 6: Faça o upload de um arquivo contendo código HTML</h2>
+            <form>
+                <input type="file" id="p6" name="pergunt6">
+            </form>
+        </section>
+
+        <!--Pergunta 7: menu suspenso-->
+        <section>
+            <h2>Pergunta 7: Selecione o atributo do input que define o seu tipo:</h2>
+            <form>
+                <select name="pergunta7" id="p7">
+                    <option value="id">id</option>
+                    <option value="type">type</option>
+                    <option value="placeholder">placeholder</option>
+                </select>
+            </form>
+        </section>
+
+        <!--Pergunta 8: imagem-->
+        <section>
+            <h2>Pergunta 8: Qual linguagem de programação é representada pela logo:</h2>
+            <figure>
+                <img src="java.svg" alt="Logotipo de uma linguagem de programação"><br>
+                <figcaption>Figura 1: Logo tipo de uma linguagem de programação</figcaption>
+            </figure>
+            <input type="text" id="p8" name="pergunta8" placeholder="Digite sua resposta...">
+        </section>
+
+        <!--Tabela de Pontuação-->
+        <section>
+            <h2>Tabela de Pontuação</h2>
+            <Table border="1">
+                <thead>
+                    <tr>
+                        <th>Pontuação</th>
+                        <th>Avaliação</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>0-2</td>
+                        <td>Não desista! Cada tentativa é uma oportunidade de aprender</td>
+                    </tr>
+
+                    <tr>
+                        <td>3-4</td>
+                        <td>Você ainda precisa melhorar. Que tal ainda estudar mais sobre Programação?</td>
+                    </tr>
+
+                    <tr>
+                        <td>5-7</td>
+                        <td>Bom! Seu conhecimento em programação está satisfatório.</td>
+                    </tr>
+
+                    <tr>
+                        <td>8</td>
+                        <td>Perfeito! Você está muito bem informado em Programação.</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Boa sorte na próxima! Estude mais para melhorar.</td>
+                    </tr>
+                </tfoot>
+            </Table>
+        </section>
+
+        <!--Lista de respostas-->
+        <section>
+            <h2>Verifique suas respostas</h2>
+            <details>
+                <summary>Clique aqui para ver as respostas do quiz </summary>
+                <ol>
+                    <li>HTML</li>
+                    <li>Domínio</li>
+                    <li>Ab23!kao8Anmd# (exemplo)</li>
+                    <li>1991</li>
+                    <li>Javascript, Java</li>
+                    <li>Arquivo deve ter extensão.html</li>
+                    <li>type</li>
+                    <li>Java</li>
+                </ol>
+            </details>
+        </section>
+
+        <!--Formulário de Feedback-->
+        <section>
+            <h2>Nos dê o seu feedback</h2>
+            <form>
+                <fieldset>
+                    <legend>Informações de contato</legend>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome"><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email"><br>
+
+                    <label for="comentarios">Comentários:</label> <br>
+                    <textarea name="comentarios" id="comentarios" rows="4" cols="50"
+                        placeholder="Digite seus comentários aqui"></textarea><br>
+                    <button>Envie o feedback</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+
+        <p class="paragrafo-footer">&copy Quiz de programadores. Todos os direitos reservados</p>
+        <p class="paragrafo-footer">Para conhecer mais sobre mim <a href="sobremim.html" target="_blank">Clique aqui</a>
+        </p>
+    </footer>
+
+    <!-- 
+As tags header(para cabeçário), main(para conteúdo principal),
+footer(para o rodapé) e section(para dividir conteúdo em seções) são tags semânticas, 
+elas não são tags de elementos espercifícos tipo título, paragráfo ou seja sevem
+para dividir o conteúdo da nossa página
+
+A tag form é para conseguir colocar a opção de múltipla escolha
+- A entrada para o usúario é o input
+Type - é o tipo de entrada
+Radio - é o tipo de botão de múltipla escolha(consegue selecionar apenas uma única escolha)
+Label - é para legenda, o que está escrito na alternativa
+placeholder - é para inserir uma escrita padrão enquanto o usuário não digitou nada
+password - para senha
+date - para data
+checkbox - tipo de botão para seleção múltipla(consegue selecionar mais de uma escolha)
+file - serve para fazer upload de um arquivo
+select - é um menu de navegação suspenso
+img - selecionar imagens
+figure - para aparecer legenda nas imagens
+figcaption - para escrever a legenda da imagem
+Table - tag utilizada para criar tabelas
+
+No html as tabelas são montadas por linhas, então a gente cria uma tag de linha e coloca cada um dos itens dentro da linha e aí depois a gente volta e cria mais uma tag de linha e dentro dessa tag de linha vão ter os itens dessa segunda linha e assim por diante.
+
+tr - é a tag de linha que é table row ou seja linha da tabela
+
+td - table data, data de  informação, são as informações que vamos colocar.
+
+A tabela pode ser dividida em 3 partes cabeçário, corpo e rodapé, para isso basta utilizar:
+
+thead- para colocar um cabeçário da  tabela
+Já para inserir uma informação, poder escrever alguma coisa do cabeçário, utiliza th
+
+tbody - é o conteúdo principal da tabela
+
+tfoot - rodapé da tabela
+colspan - é o atributo que define o número de colunas que deseja ocupar
+
+<details></details> - é uma tag utilizada como se fosse um menu suspenso para só conseguir ver as respostas quando clicar
+
+summary - é o sumário, tipo a legenda do que queremos que apareça
+
+<textarea name="" id=""></textarea> - para uma caixa de texto
+
+rows - para tamanho de linhas
+cols - para tamanho de colunas
+
+<fieldset></fieldset> - vai criar uam área tipo uma borda indicando como se fosse uma área esperífica do site.
+
+&copy - para utilizar o simbolo c com a bolinha que é dos direitos reservados;
+-->
+</body>
+
+</html
